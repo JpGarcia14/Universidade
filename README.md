@@ -31,6 +31,7 @@ Lista as linguagens/ferramentas mais usadas ao longo do repositório, por exempl
 - Java
 - Prolog
 - SQL
+- JavaScript / html / CSS
 
 ## 📄 Licença
 
